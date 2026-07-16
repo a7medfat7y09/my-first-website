@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoPower - Sustainable Energy</title>
+    <!-- خطوط جوجل لدعم اللغتين بشكل متناسق وأنيق -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. شريط التنقل (Navbar) -->
+    <header class="navbar-container">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">ECO<span class="light-text">POWER</span></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#" class="active" data-key="nav-home">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" data-key="nav-solutions">Solutions <span class="arrow">▼</span></a>
+                </li>
+                <li><a href="#" data-key="nav-pricing">Pricing</a></li>
+                <li><a href="#" data-key="nav-about">About</a></li>
+                <li><a href="#" data-key="nav-contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- زر تبديل اللغة -->
+                <button id="lang-btn" class="lang-toggle">العربية</button>
+                <a href="#" class="btn-quote" data-key="nav-btn">Get a Quote</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 2. قسم البانر الرئيسي (Hero Section) -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 data-key="hero-title">ACCELERATE YOUR SUSTAINABLE ENERGY JOURNEY.</h1>
+            <p data-key="hero-desc">Powering homes and businesses with clean, reliable, and affordable solar and wind energy.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-green" data-key="hero-btn-1">Our Solutions</a>
+                <a href="#" class="btn-outline" data-key="hero-btn-2">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. قسم جدول مقارنة الخطط (Pricing/Comparison Table) -->
+    <section class="comparison-section">
+        <div class="section-header">
+            <span class="section-tag" data-key="comp-tag">Why Choose EcoPower?</span>
+            <h2 data-key="comp-title">Neat Comparison Table</h2>
+        </div>
+
+        <div class="comparison-container">
+            <!-- العمود الأيسر: الميزات (Features Label) -->
+            <div class="features-column">
+                <h3 data-key="feat-title">Our Energy Plans</h3>
+                <p class="feat-subtitle" data-key="feat-sub">Plan Features</p>
+                <ul class="features-list">
+                    <li data-key="feat-1">⚡ Capacity</li>
+                    <li data-key="feat-2">🍃 Savings</li>
+                    <li data-key="feat-3">⏱️ Reliability</li>
+                    <li data-key="feat-4">📞 Tech Support</li>
+                    <li data-key="feat-5">💲 Cost</li>
+                </ul>
+            </div>
+
+            <!-- الكروت (Plans Cards) -->
+            <div class="cards-wrapper">
+                <!-- كارت منزلي -->
+                <div class="plan-card">
+                    <div class="card-header">
+                        <span class="icon">🏠</span>
+                        <div>
+                            <h4 data-key="card1-title">Residential</h4>
+                            <p data-key="card1-sub">Home</p>
+                        </div>
+                    </div>
+                    <ul class="card-specs">
+                        <li data-key="card1-spec1">Up to 10kW</li>
+                        <li data-key="card1-spec2">40% Savings</li>
+                        <li data-key="card1-spec3">99.8% Uptime</li>
+                        <li data-key="card1-spec4">24/7 Support</li>
+                    </ul>
+                    <div class="card-price" data-key="card1-price">$149/mo</div>
+                    <button class="btn-select" data-key="btn-select">Select Plan</button>
+                </div>
+
+                <!-- كارت تجاري -->
+                <div class="plan-card highlight">
+                    <div class="card-header">
+                        <span class="icon">🏢</span>
+                        <div>
+                            <h4 data-key="card2-title">Commercial</h4>
+                            <p data-key="card2-sub">Building</p>
+                        </div>
+                    </div>
+                    <ul class="card-specs">
+                        <li data-key="card2-spec1">Up to 500kW</li>
+                        <li data-key="card2-spec2">55% Savings</li>
+                        <li data-key="card2-spec3">99.9% Uptime</li>
+                        <li data-key="card2-spec4">24/7 Support</li>
+                    </ul>
+                    <div class="card-price" data-key="card2-price">$899/mo</div>
+                    <button class="btn-select" data-key="btn-select">Select Plan</button>
+                </div>
+
+                <!-- كارت صناعي -->
+                <div class="plan-card">
+                    <div class="card-header">
+                        <span class="icon">🏭</span>
+                        <div>
+                            <h4 data-key="card3-title">Industrial</h4>
+                            <p data-key="card3-sub">Factory</p>
+                        </div>
+                    </div>
+                    <ul class="card-specs">
+                        <li data-key="card3-spec1">Over 1MW</li>
+                        <li data-key="card3-spec2">50% Savings</li>
+                        <li data-key="card3-spec3">99.9% Uptime</li>
+                        <li data-key="card3-spec4">24/7 Support</li>
+                    </ul>
+                    <div class="card-price" data-key="card3-price">$1999/mo</div>
+                    <button class="btn-select" data-key="btn-select">Select Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. قسم اتصل بنا (Contact Form) -->
+    <section class="contact-section">
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <span class="contact-tag" data-key="form-tag">Contact Us</span>
+                <h2 data-key="form-title">Ready to Switch? Get in Touch</h2>
+                <p data-key="form-desc">Powering homes and businesses with clean, reliable solar and wind energy. Contact us to find out more.</p>
+            </div>
+
+            <div class="contact-form-container">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-row">
+                        <input type="text" id="input-name" placeholder="Full Name" required>
+                        <input type="email" id="input-email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-row">
+                        <select id="input-type">
+                            <option value="" disabled selected data-key="form-select-hold">Property Type</option>
+                            <option value="residential" data-key="form-opt-1">Residential</option>
+                            <option value="commercial" data-key="form-opt-2">Commercial</option>
+                            <option value="industrial" data-key="form-opt-3">Industrial</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <textarea id="input-msg" placeholder="Message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit" data-key="form-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- كود الجافا سكريبت للترجمة الفورية -->
+    <script src="script.js"></script>
+</body>
+</html>

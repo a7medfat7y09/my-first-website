@@ -1,0 +1,501 @@
+/* ----------------------------------------------------
+   1. الإعدادات العامة والخطوط والتهيئة
+------------------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+/* دعم الخطوط بناءً على اللغة المفضلة */
+html[dir="ltr"] body {
+    font-family: 'Poppins', sans-serif;
+}
+
+html[dir="rtl"] body {
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background-color: #0b151c; /* اللون الداكن الأساسي */
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* ----------------------------------------------------
+   2. شريط التنقل (Navbar)
+------------------------------------------------------- */
+.navbar-container {
+    width: 100%;
+    background-color: #0d1921;
+    padding: 15px 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.logo-text {
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+}
+
+.logo-text .light-text {
+    color: #4ade80; /* أخضر برّاق */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #4ade80;
+}
+
+/* أسهم القائمة المنسدلة */
+.arrow {
+    font-size: 0.6rem;
+    margin-left: 3px;
+}
+
+html[dir="rtl"] .arrow {
+    margin-left: 0;
+    margin-right: 3px;
+}
+
+/* أزرار الهيدر */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.lang-toggle {
+    background: transparent;
+    border: 1px solid #4ade80;
+    color: #4ade80;
+    padding: 6px 12px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.lang-toggle:hover {
+    background-color: #4ade80;
+    color: #0b151c;
+}
+
+.btn-quote {
+    text-decoration: none;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.btn-quote:hover {
+    background-color: #ffffff;
+    color: #0b151c;
+    border-color: #ffffff;
+}
+
+/* ----------------------------------------------------
+   3. البانر الرئيسي (Hero Section)
+------------------------------------------------------- */
+.hero-section {
+    position: relative;
+    height: 75vh;
+    min-height: 500px;
+    /* صورة توربينات هواء وخلايا شمسية في الغروب */
+    background-image: url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(11, 21, 28, 0.9) 30%, rgba(11, 21, 28, 0.4) 100%);
+}
+
+html[dir="rtl"] .hero-overlay {
+    background: linear-gradient(270deg, rgba(11, 21, 28, 0.9) 30%, rgba(11, 21, 28, 0.4) 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    max-width: 650px;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #94a3b8;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-green {
+    text-decoration: none;
+    background-color: #22c55e;
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+.btn-green:hover {
+    background-color: #16a34a;
+}
+
+.btn-outline {
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+.btn-outline:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ----------------------------------------------------
+   4. قسم جدول المقارنة والأسعار (Comparison Table)
+------------------------------------------------------- */
+.comparison-section {
+    padding: 80px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-tag {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.section-header h2 {
+    font-size: 2rem;
+    margin-top: 10px;
+}
+
+.comparison-container {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* قائمة الميزات باليسار */
+.features-column {
+    background-color: #0d1921;
+    border-radius: 12px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.features-column h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #4ade80;
+}
+
+.feat-subtitle {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+}
+
+.features-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.features-list li {
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+/* كروت الخطط */
+.cards-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.plan-card {
+    background-color: #ffffff;
+    color: #0b151c;
+    border-radius: 12px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* الكارت المميز المنتصف */
+.plan-card.highlight {
+    background-color: #1e293b;
+    color: #ffffff;
+    border: 1.5px solid #4ade80;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.card-header .icon {
+    font-size: 1.8rem;
+}
+
+.card-header h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.card-header p {
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+.plan-card.highlight .card-header p {
+    color: #94a3b8;
+}
+
+.card-specs {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.card-specs li {
+    font-size: 0.9rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding-bottom: 8px;
+}
+
+.plan-card.highlight .card-specs li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card-price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #22c55e;
+}
+
+.btn-select {
+    width: 100%;
+    background-color: #22c55e;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-select:hover {
+    background-color: #16a34a;
+}
+
+/* ----------------------------------------------------
+   5. قسم اتصل بنا (Contact Form)
+------------------------------------------------------- */
+.contact-section {
+    background-color: #0d1921;
+    padding: 80px 40px;
+}
+
+.contact-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.contact-info .contact-tag {
+    color: #4ade80;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.contact-info h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+/* الفورم والتصميم الأبيض النظيف */
+.contact-form-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.contact-form input, 
+.contact-form select, 
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.contact-form input:focus, 
+.contact-form select:focus, 
+.contact-form textarea:focus {
+    border-color: #22c55e;
+    background-color: #ffffff;
+}
+
+.btn-submit {
+    background-color: #22c55e;
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #16a34a;
+}
+
+/* ----------------------------------------------------
+   6. التوافقية مع الهواتف والأجهزة اللوحية
+------------------------------------------------------- */
+@media (max-width: 992px) {
+    .comparison-container {
+        grid-template-columns: 1fr;
+    }
+    .features-column {
+        display: none; /* إخفاء عمود العناوين على الموبايل للتبسيط والجمالية */
+    }
+    .cards-wrapper {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* لإضافة قائمة متجاوبة لاحقاً */
+    }
+    .hero-section {
+        padding: 0 20px;
+        text-align: center;
+        justify-content: center;
+    }
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    .hero-buttons {
+        justify-content: center;
+    }
+    .contact-form-container {
+        padding: 20px;
+    }
+    .form-row {
+        flex-direction: column;
+    }
+}
